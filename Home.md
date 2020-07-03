@@ -4,5 +4,5 @@ Welcome to the matcore-aem wiki!
 # Contents
 
 - [Components](Components)
-  - [Button](Button)
+  - [Button](Button-Component)
   - Tabs
