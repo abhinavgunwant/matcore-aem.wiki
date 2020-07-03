@@ -3,6 +3,6 @@ Welcome to the matcore-aem wiki!
 
 # Contents
 
-- Components
+- [Components](Components)
   - Button
   - Tabs
