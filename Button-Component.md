@@ -1,0 +1,2 @@
+# Dialog
+The dialog for button component has option to set mdc styles in the "MDC Styles" tabs. The icon field on the default core component dialog has been replaced with an "Icon" section on the "Properties" tab in the dialog.
